@@ -1,0 +1,71 @@
+@font-face {
+  font-family: Oswald;
+  src: url("Oswald-Variable.ttf") format("truetype");
+  font-weight: 200 700;
+  font-display: swap;
+}
+
+:root {
+  --paper: #f6f0dc;
+  --ink: #2a261b;
+  --muted: #655d47;
+  --line: #d5c9a4;
+  --olive: #4b5a26;
+  --dark: #1e1b14;
+  --cream: #f3e9c6;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+a { color: var(--olive); text-underline-offset: 3px; }
+a:focus-visible, summary:focus-visible { outline: 3px solid #c9a24a; outline-offset: 3px; }
+
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+
+header { background: var(--dark) url("header.jpg") center 62% / cover; }
+.scene { display: flex; justify-content: center; padding: 28px 20px 72px; }
+.scene img { display: block; width: min(320px, 72vw); height: auto; }
+
+nav { background: var(--dark); }
+nav .wrap { display: flex; flex-wrap: wrap; gap: 0 24px; }
+nav a {
+  padding: 12px 0;
+  color: var(--cream);
+  font: 500 17px/1.4 Oswald, sans-serif;
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+}
+nav a:hover, nav a[aria-current] { border-bottom-color: #c9a24a; }
+nav .lang { margin-left: auto; }
+
+main.wrap { padding-top: 40px; padding-bottom: 64px; }
+
+h1, h2 { font-family: Oswald, sans-serif; line-height: 1.25; text-wrap: balance; }
+h1 { margin: 0 0 8px; font-size: 38px; font-weight: 600; }
+h2 { margin: 40px 0 8px; font-size: 24px; font-weight: 600; }
+p, ul { margin: 0 0 16px; }
+ul { padding-left: 22px; }
+li { margin-bottom: 6px; }
+.date { color: var(--muted); }
+
+.contact { margin: 24px 0; padding: 20px 0; border: solid var(--line); border-width: 1px 0; }
+.contact h2 { margin-top: 0; }
+.contact p:last-child { margin-bottom: 0; }
+.mail { font-size: 20px; font-weight: 600; overflow-wrap: anywhere; }
+
+details { border-bottom: 1px solid var(--line); }
+summary { padding: 14px 0; font-weight: 600; cursor: pointer; }
+
+.pages { padding: 0; list-style: none; }
+.pages li { margin: 0; border-bottom: 1px solid var(--line); }
+.pages a { display: block; padding: 16px 0; font: 500 22px/1.4 Oswald, sans-serif; text-decoration: none; }
+.pages a:hover { text-decoration: underline; }
+
+footer { border-top: 1px solid var(--line); padding: 20px 0 40px; color: var(--muted); font-size: 15px; }
