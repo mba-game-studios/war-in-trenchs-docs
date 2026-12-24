@@ -15,5 +15,5 @@ Settings > Pages > Source: **Deploy from a branch**, Branch: `main`, klasör: `/
 ## Güncelleme
 
 - Metni değiştirirken iki dili birlikte güncelle.
-- Gizlilik politikası değişirse yürürlük tarihini de değiştir. Oyuna reklam, analiz, hesap ya da uygulama içi satın alma eklenirse politika ve App Store'daki App Privacy yanıtı da değişmeli.
+- Gizlilik politikası değişirse yürürlük tarihini de değiştir. Oyuna reklam, analiz ya da hesap eklenirse, satın alma Apple dışında bir hizmete bağlanırsa politika ve App Store'daki App Privacy yanıtı da değişmeli.
 - İletişim e-postası dört sayfada geçer: iki dildeki destek ve gizlilik sayfaları.
